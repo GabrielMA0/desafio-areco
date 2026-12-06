@@ -70,3 +70,7 @@ src/
 2. Substituiria a simulação de IA por uma API que produzisse uma configuração estruturada e validável, com verificações de permissões aplicadas no servidor.
 3. Implementaria persistência real da aprovação, inclusão na lista de relatórios.
 4. Adicionaria testes automatizados para busca, ordenação, estados de erro, permissões e aprovação; também testes de fluxo no navegador.
+
+## Vídeo
+
+Link: https://drive.google.com/file/d/1TeRvpuMWU_vCF787WueG4rnKnTdCBO7k/view?usp=sharing
