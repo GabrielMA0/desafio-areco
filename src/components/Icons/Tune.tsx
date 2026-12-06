@@ -1,0 +1,10 @@
+export function TuneIcon({ className }: { className?: string }) {
+  return (
+    <svg aria-hidden="true" className={`system-icon ${className || 'text-2xl'}`} fill="none" height="1em" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" viewBox="0 0 24 24" width="1em" xmlns="http://www.w3.org/2000/svg">
+      <path d="M4 6h9m4 0h3M4 12h3m4 0h9M4 18h9m4 0h3" />
+      <circle cx="15" cy="6" r="2" />
+      <circle cx="9" cy="12" r="2" />
+      <circle cx="15" cy="18" r="2" />
+    </svg>
+  )
+}
